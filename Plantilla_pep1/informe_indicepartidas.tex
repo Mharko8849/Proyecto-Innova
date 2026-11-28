@@ -69,7 +69,7 @@
 \producto\ aborda un problema estructural en el mercado de los contratistas
 independientes y pequeñas empresas de especialidades: la incapacidad de comparar
 sistemáticamente lo que cotizaron con lo que realmente les costó ejecutar el trabajo.
-Seis entrevistas de validación, con operadores de vidriería, un contratista general,
+Seis entrevistas de validación con operadores de vidriería, un contratista general,
 un constructor civil, un contratista de climatización y un experto en finanzas e
 ingeniería, documentan desviaciones declaradas de entre el 2\,\% y el 30\,\% sobre
 el presupuesto, acompañadas de un desconocimiento generalizado del margen real de
@@ -95,7 +95,7 @@ dispone de compromisos verificables de pago \hip.
 \subsection{Enunciado}
 
 Los contratistas independientes y los responsables de pequeñas empresas de
-especialidades, vidriería, electricidad, climatización, terminaciones, necesitan
+especialidades (vidriería, electricidad, climatización, terminaciones), necesitan
 preparar cotizaciones que cubran correctamente sus costos y les permitan obtener
 una utilidad real. Sin embargo, la mayoría trabaja con cuadernos, planillas o
 presupuestos anteriores y no compara sistemáticamente lo cotizado con lo realmente
@@ -114,7 +114,7 @@ El experto en finanzas e ingeniería lo sintetizó con precisión:
 ``Muchas empresas quiebran por no hacer los presupuestos como corresponde.
 [El subcotizar] te cae en los cobros, a veces cobraste muy barato, y eso
 puede no tener vuelta atrás.'' \ev{E-04} [cita parcialmente parafraseada
-para uso formal; la transcripción está disponible en el archivo de entrevistas]
+para uso formal; la transcripción íntegra está disponible en el archivo de entrevistas]
 \end{quote}
 
 \subsection{Quién tiene el problema}
@@ -243,290 +243,677 @@ Buildertrend / Procore (suscripción empresarial) & Gestión integral de proyect
   para pymes pequeñas de especialidades a un precio mensual bajo.
 \end{itemize}
 
+% ======================================================================
 \section{Validación con usuarios}
 
 \subsection{Con quién hablamos}
-La bitácora registra seis conversaciones y el archivo de resúmenes
-contiene cinco fichas con código. El contacto de climatización figura
-en la bitácora y queda pendiente incorporar su ficha al conjunto
-anonimizado. La simulación de florería se utilizó para explorar un rubro
-configurable. Las fechas que difieren entre archivos se indican en el
-anexo.
 
 \begin{tabularx}{\linewidth}{@{}lXll@{}}
 \toprule
 \textbf{Código} & \textbf{Rol y sector} & \textbf{Fecha} & \textbf{Tipo} \\
 \midrule
-E-01 & Contratista independiente de vidriería & 02/10/2026 & Cliente objetivo \\
-E-02 & Responsable de una pyme de vidriería & 02/10/2026 & Cliente objetivo \\
-E-03 & Contratista general de construcción y electricidad & Octubre de 2026 & Segundo cliente potencial \\
-E-04 & Profesional de ingeniería y finanzas, con experiencia en servicios técnicos & Octubre de 2026 & Experto \\
-E-05 & Constructor civil del sector edificación & Octubre de 2026 & Experto técnico \\
+E-01 & Contratista independiente, instalación de vidrios y ventanas (operador único) & 02/10/2026 & Cliente objetivo \\
+E-02 & Pyme de vidriería y aluminio (operador con ayudante) & 02/10/2026 & Cliente objetivo \\
+E-03 & Contratista general de construcción y electricidad (subcontrata cuadrillas) & 03/10/2026 & Segundo cliente potencial \\
+E-04 & Profesional de finanzas e ingeniería, ex dueño de pyme de servicios técnicos & 02--03/10/2026 & Experto \\
+E-05 & Constructor civil, terminaciones y edificación en altura & Octubre 2026 & Experto técnico \\
+E-06 & Contratista de climatización y ventilación (Pyme, hoteles y edificios) & 09/10/2026 & Cliente objetivo \\
 \bottomrule
 \end{tabularx}
 
-\subsection{Hallazgos que se repiten}
-Los dos casos de vidriería describen cotización manual y ausencia de una
-comparación sistemática al cierre \ev{E-01}\,\ev{E-02}. El tiempo
-disponible condiciona la captura: E-02 contempla registrar en terreno si
-el flujo exige pocos datos, mientras que E-05 apunta a una captura simple
-a cargo del administrador de obra \ev{E-02}\,\ev{E-05}. La
-confidencialidad también influye en la posibilidad de compartir datos:
-se mencionaron riesgos de identificación y exposición del margen
-\ev{E-01}\,\ev{E-05}.
+\subsection{Hallazgos transversales que se repiten}
 
-\subsection{Lo que nos sorprendió y lo que contradijo la hipótesis inicial}
-E-01 concentra la ejecución en una sola persona y considera difícil
-registrar a diario. E-05 indica que, en una obra con roles separados,
-el registro debería recaer en el administrador o jefe de terreno. El
-piloto debe distinguir quién registra y en qué momento puede hacerlo
-en cada tipo de organización \ev{E-01}\,\ev{E-05}\,\hip. E-03 pidió
-referencias verificables y contactos por especialidad, lo que abre una
-posible línea de producto para un segundo cliente \ev{E-03}\,\hip.
+\begin{enumerate}
+  \item \textbf{Cotización manual generalizada.} Todos los clientes objetivo (E-01,
+  E-02, E-06) preparan sus presupuestos de forma manual o semi-manual (cuaderno,
+  Excel propio, lista de precios de proveedor), sin herramienta que integre ejecución
+  real.
 
+  \item \textbf{Ausencia de comparación al cierre.} Ninguno de los tres clientes
+  objetivo realiza una comparación sistemática entre lo cotizado y lo realmente
+  gastado; algunos reconocen saberlo solo cuando el dinero ``alcanza justo''
+  \ev{E-01}\,\ev{E-02}\,\ev{E-06}.
+
+  \item \textbf{El registro es viable si es rápido.} E-02 lo haría si el formulario
+  exige pocos campos. E-05 señala que debe ser tan intuitivo como WhatsApp. E-06
+  ya centraliza reportes por foto y ve bien una app sencilla, siempre que no exija
+  precios estándar de mercado para maquinaria compleja \ev{E-02}\,\ev{E-05}\,\ev{E-06}.
+
+  \item \textbf{Confidencialidad como condición.} E-01 teme fugas de identidad
+  que generen conflictos con socios o extorsión. E-05 rechaza exponer márgenes a
+  competidores directos. La protección de datos privados es una condición de adopción,
+  no un diferenciador opcional \ev{E-01}\,\ev{E-05}.
+
+  \item \textbf{El índice agrupado tiene demanda condicionada.} E-01, E-02 y E-03
+  valoran un índice de referencia, pero con garantías de anonimización y, en el
+  caso de E-03, acompañado de un directorio de especialistas verificados
+  \ev{E-01}\,\ev{E-02}\,\ev{E-03}.
+\end{enumerate}
+
+\subsection{Hallazgos que modificaron la hipótesis inicial}
+
+\begin{description}
+  \item[E-01 --- Operador único:] Supusimos que habría personal secundario disponible
+  para registrar en terreno. Este perfil concentra cotización, compra y ejecución
+  en una sola persona. El registro diario es poco viable; la herramienta debe capturar
+  datos como subproducto del proceso de compra, no como tarea adicional.
+
+  \item[E-02 --- Desconocimiento del margen:] Suponíamos algún nivel de control
+  empírico. El entrevistado declara desconocer su margen neto. Esto confirma el
+  problema y agrega urgencia, y a la vez alerta de que el precio del software es
+  una barrera real: evalúo software especializado y lo descartó por caro.
+
+  \item[E-04 --- Velocidad no es el gancho:] Supusimos que la agilidad de cotización
+  era el valor principal. El experto indica que la velocidad ya está parcialmente
+  resuelta por la IA y por plantillas; lo insustituible son los costos históricos
+  fidedignos y el blindaje ante alzas de proveedores.
+
+  \item[E-05 --- Quién registra en obra mediana:] En organizaciones con roles
+  separados, el capturador de datos no es el operario sino el Administrador de Obra
+  o Jefe de Terreno. El prototipo y el flujo deben contemplar ese rol diferenciado.
+
+  \item[E-06 --- Valor del índice en rubros de alta especificidad:] Los precios
+  genéricos de mercado no sirven para maquinaria de climatización; el valor en ese
+  sector está en registrar y controlar costos internos reales y tiempos muertos,
+  y en gestionar listas de precios privadas por proveedor.
+\end{description}
+
+% ======================================================================
 \section{El experimento}
 
-\subsection{Tarjeta de prueba}
-\begin{description}[leftmargin=!,labelwidth=4cm]
-  \item[Creíamos que] Un registro móvil rápido y con pocos campos
-  permitiría capturar costos reales de manera recurrente \hip.
-  \item[Para verificarlo] Se diseñó un formulario con trabajo, partida,
-  cantidad ejecutada, materiales, costo real, horas y observación opcional.
-  \item[Mediremos] Participantes, cantidad de registros, tiempo,
-  necesidad de ayuda y recurrencia.
-  \item[Teníamos razón si] Al menos tres de cinco participantes hacían
-  tres registros y el 80\,\% de los registros se completaba en
-  30 segundos o menos.
-\end{description}
-Fuente del diseño y del criterio: \texttt{experimento.md}.
+\subsection{Supuesto más riesgoso}
 
-\subsection{Ejecución}
-El prototipo está en desarrollo. El equipo realizará la prueba de
-registro cuando esté disponible. El piloto queda pendiente, junto con
-las mediciones de tiempo y recurrencia.
+Los contratistas registrarán regularmente sus costos reales si el proceso es
+suficientemente rápido y sencillo. Este supuesto es fundamental: sin registro
+recurrente de ejecución, el sistema no puede comparar cotizado vs.\ ejecutado ni
+construir histórico de costos.
+
+\textbf{Nota sobre la distinción entre dos pruebas.}
+Este informe describe dos experimentos de distinto alcance que no deben confundirse:
+(a)~una \emph{prueba de usabilidad} sobre el prototipo en Figma, ya ejecutada con
+n=2 (los mismos E-01 y E-02, con riesgo de sesgo de cortesía), que arrojó tiempos
+orientativos; y (b)~el \emph{experimento de campo} original, diseñado para 5
+participantes independientes registrando costos reales durante varios días, que
+sigue pendiente de ejecución. La tarjeta de prueba a continuación corresponde al
+diseño del experimento de campo. Los resultados de la prueba de usabilidad se
+presentan en la sección~\ref{sec:resultados-prototipo}.
+
+\subsection{Tarjeta de prueba (experimento de campo --- pendiente)}
+
+\begin{description}[leftmargin=!,labelwidth=5cm]
+  \item[Creemos que] Un contratista puede completar el registro de cuenta en menos
+  de 1 min, cotizar en menos de 10 min con partidas preconfiguradas y registrar
+  costos reales en menos de 30 s, haciendo viable el uso continuo.
+  \item[Para verificarlo] Se utilizará el prototipo funcional con: registro de usuario
+  y selección de rubro, módulo de cotización con partidas predefinidas (materiales
+  y mano de obra), aprobación de cotización, formulario móvil de registro de costos
+  y vista de comparación automática.
+  \item[Mediremos] Tiempos por etapa, errores de navegación, tasa de completitud
+  autónoma y campos ignorados.
+  \item[Tenemos razón si] Al menos tres de cinco participantes completan tres registros
+  en $\leq$30 s cada uno y el 80\,\% de los registros se completa en ese tiempo sin
+  asistencia.
+\end{description}
+
+\subsection{Resultados de la prueba de usabilidad con prototipo}
+\label{sec:resultados-prototipo}
+
+\textbf{Alcance y limitaciones.} La prueba se aplicó sobre el prototipo estático en
+Figma a dos participantes (P-01 = E-01 y P-02 = E-02), ambos previamente
+entrevistados. El tamaño de muestra (n=2) y el vínculo previo con el equipo
+introducen un sesgo de cortesía que puede inflar los resultados. Los tiempos son
+indicativos de viabilidad, no evidencia definitiva de adopción.
+
+\textbf{Condición.} Las partidas estaban precargadas en el prototipo; en un contexto
+real, el usuario debe configurarlas primero, lo cual puede aumentar los tiempos.
+
+\begin{tabularx}{\linewidth}{@{}lXccc@{}}
+\toprule
+\textbf{Etapa} & \textbf{Meta} & \textbf{P-01} & \textbf{P-02} & \textbf{¿Cumple?} \\
+\midrule
+Registro de cuenta (onboarding) & $\leq$1:00 min & 1 min 15 s & 0 min 52 s & Parcial \\
+Elaboración de cotización & $\leq$10:00 min & 4 min 20 s & 3 min 10 s & Sí (amplio) \\
+Registro de costo --- intento 1 (exploratorio) & $\leq$30 s & 41 s & 36 s & No \\
+Registro de costo --- intento 2 (compra insumos) & $\leq$30 s & 22 s & 19 s & Sí \\
+Registro de costo --- intento 3 (mano de obra) & $\leq$30 s & 24 s & 21 s & Sí \\
+\bottomrule
+\end{tabularx}
+
+\subsubsection*{Fricciones observadas}
+
+\begin{itemize}
+  \item Tras aceptar la cotización, ambos participantes no encontraban dónde
+  registrar los costos reales (falta de acceso directo desde esa pantalla).
+  \item Al ingresar costos, el formato del formulario generó confusión inicial.
+  \item Ambos omitieron los campos ``Horas de trabajo'' y ``Notas descriptivas'';
+  se concentraron en monto y cantidad.
+  \item Preguntaron si el valor era neto o con IVA.
+\end{itemize}
+
+\subsubsection*{Mejoras aplicadas al prototipo}
+
+\begin{enumerate}
+  \item Botón de acceso directo a registro de costos reales desde la cotización aprobada.
+  \item Navegación guiada con mejores botones de transición entre pantallas.
+  \item Rediseño del formulario de ingreso de costos para evitar confusión de estructura.
+  \item Etiqueta explícita ``Neto / Total con IVA'' en el campo de monto.
+  \item Colapso de campos opcionales (horas y observaciones) para aliviar la vista en terreno.
+\end{enumerate}
 
 \subsection{Tarjeta de aprendizaje}
-\textbf{Observamos} que el esfuerzo de registrar es una preocupación
-para los entrevistados \ev{E-01}\,\ev{E-02}\,\ev{E-05}.
-\textbf{Frente al criterio}, todavía faltan los datos del piloto.
-\textbf{Aprendimos} que la prueba debe considerar quién registra y
-cómo se inserta esa tarea en el trabajo. \textbf{Por lo tanto},
-mantendremos el criterio escrito y mediremos el uso en cuanto esté
-listo el prototipo.
 
+\textbf{Observamos} que, en la prueba de usabilidad con prototipo estático (n=2,
+sesgo de cortesía), los tiempos de cotización (3--4 min) y de registro habitual
+(19--24 s, intento 2 en adelante) se mantuvieron dentro de los umbrales propuestos.
+Sin embargo, el onboarding no cumplió el criterio para P-01 (1 min 15 s frente a
+$\leq$1 min) y el primer intento de registro falló en ambos participantes (41 s y
+36 s), lo que indica que la curva de aprendizaje inicial es un riesgo real de
+adopción.
+\textbf{Frente al criterio,} los datos son insuficientes para declarar el supuesto
+validado: la prueba fue sobre un prototipo estático con partidas precargadas, no
+sobre el flujo real con datos propios del usuario.
+\textbf{Aprendimos} que el flujo entre cotizar y registrar debe ser mucho más
+directo, que la interfaz debe reducir pasos intermedios y que la etiqueta de IVA y
+la navegación entre pantallas son puntos concretos de fricción.
+\textbf{Por lo tanto,} perseveramos con ajustes de producto. El experimento de campo
+(5 participantes, varios días, flujo real) sigue pendiente y es el que permitirá
+validar o refutar el supuesto de registro recurrente.
+
+% ======================================================================
 \section{Propuesta de valor y solución}
 
-\subsection{Perfil del cliente}
+\subsection{Perfil del cliente --- Decisor de vidriería}
+
 \begin{tabularx}{\linewidth}{@{}lXXX@{}}
 \toprule
-\textbf{Actor} & \textbf{Trabajo} & \textbf{Frustración} & \textbf{Resultado esperado} \\
+\textbf{Dimensión} & \textbf{Trabajos} & \textbf{Frustraciones} & \textbf{Alegrías esperadas} \\
 \midrule
-Decisor de vidriería &
-Cotizar a medida y saber si el trabajo cubre sus costos \ev{E-01}\,\ev{E-02} &
-Recalcular a mano y descubrir sobrecostos tarde \ev{E-01}\,\ev{E-02} &
-Reutilizar componentes y conocer el resultado por trabajo \ev{E-01}\,\ev{E-02}\,\hip \\
+Cotización &
+  Preparar presupuestos que cubran materiales, mano de obra, gastos y utilidad &
+  Recalcular desde cero en cada trabajo; errores de cubicación; precios desactualizados &
+  Reutilizar componentes y cotizar en minutos \\
 \addlinespace
-Administrador de obra &
-Registrar cantidades y costos de ejecución cuando existe un rol
-separado de administración \ev{E-05} &
-Dificultad de añadir una tarea de registro al trabajo en terreno \ev{E-05} &
-Capturar cantidades y costos mediante un flujo breve \ev{E-05}\,\hip \\
+Control de costos &
+  Conocer el costo real después de ejecutar el trabajo &
+  Detectar sobrecostos al pagar materiales; desconocer el margen neto &
+  Ver la desviación automáticamente al cierre \\
+\addlinespace
+Privacidad &
+  Proteger márgenes e identidad comercial &
+  Riesgo de que se filtren nombres, clientes o precios individuales &
+  Datos privados por cuenta, separados del índice público \\
+\addlinespace
+Referencia de mercado &
+  Comparar sus precios con el mercado sin exponer información propia &
+  No tiene referencias confiables de lo que cobran sus pares &
+  Índice anonimizado para verificar si su pricing es competitivo \\
 \bottomrule
 \end{tabularx}
+
+\subsection{Perfil del cliente --- Administrador de Obra}
+
+En proyectos de construcción con roles diferenciados, el capturador de datos no es
+el maestro sino el Administrador de Obra o Jefe de Terreno:
+
+\begin{itemize}
+  \item \textbf{Trabajos:} registrar cantidades y costos de ejecución; controlar
+  desviaciones; reportar imprevistos.
+  \item \textbf{Frustraciones:} completar demasiados registros; herramientas
+  complejas; duplicar información.
+  \item \textbf{Alegrías esperadas:} registrar desde el teléfono con una interfaz
+  análoga a WhatsApp \ev{E-05}; reducir trabajo administrativo; adjuntar observaciones.
+\end{itemize}
 
 \subsection{Propuesta de valor}
-Para independientes y pymes de vidriería que cotizan trabajos a medida,
-ÍndicePartidas propone reutilizar componentes al presupuestar y mostrar
-la diferencia entre costo previsto y costo real al terminar el trabajo
-\ev{E-01}\,\ev{E-02}\,\hip. La cotización reutilizable busca reducir el
-recálculo, el registro breve busca reducir el esfuerzo de captura y la
-comparación entrega un dato para ajustar futuras cotizaciones \hip.
-Las alzas de proveedores y contingencias en terreno siguen siendo
-riesgos del trabajo \ev{E-01}.
 
-\subsection{Alcance del MVP}
-\begin{tabularx}{\linewidth}{@{}XX@{}}
+Para contratistas independientes y pymes de vidriería y especialidades que cotizan
+trabajos a medida, \producto\ es una plataforma de cotización y control de costos
+que permite configurar productos mediante componentes reutilizables, comparar lo
+presupuestado con lo ejecutado en una vista privada y utilizar ese historial para
+mejorar futuras cotizaciones.
+
+A diferencia de utilizar cuadernos, planillas aisladas o presupuestos anteriores,
+\producto\ conecta el ciclo \textbf{Cotizar $\rightarrow$ Ejecutar $\rightarrow$ Registrar $\rightarrow$ Comparar $\rightarrow$
+Aprender}, permitiendo posteriormente consultar referencias agregadas de costos y
+rendimientos reales del mercado.
+
+\subsection{Cotizador modular}
+
+Las entrevistas E-01 y E-02 identificaron la necesidad de configurar productos
+complejos mediante componentes individuales. Por ejemplo, al presupuestar una ventana
+de aluminio, el usuario selecciona:
+
+\begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-\textbf{Problema} & \textbf{Función imprescindible propuesta} \\
+\textbf{Componente} & \textbf{Opciones de configuración} \\
 \midrule
-Rehacer cálculos en cada cotización \ev{E-01}\,\ev{E-02} &
-Preparar y aceptar una cotización a partir de una partida reutilizable \hip. \\
-Falta de un registro fácil de costos en ejecución \ev{E-01}\,\ev{E-02}\,\ev{E-05} &
-Registrar cantidad y costo real en un trabajo asociado a la cotización \hip. \\
-Dificultad para conocer la desviación al cierre \ev{E-01}\,\ev{E-02} &
-Comparar costo previsto y costo real en una vista privada \hip. \\
+Vidrio & Tipo (monolítico, laminado, templado) y espesor \\
+Dimensiones & Ancho y alto en cm \\
+Estructura & Aluminio o PVC \\
+Línea de perfiles & Según catálogo del fabricante \\
+Manilla & Tipo o ausencia \\
+Rodamientos & Cantidad \\
+Accesorios & Según configuración \\
 \bottomrule
 \end{tabularx}
 
-\textbf{Después.} Configuración avanzada de componentes, historial y
-versiones ampliadas, índice agregado y directorio, según lo que muestren
+El sistema calcula internamente el costo total y genera un documento comercial que
+muestra solo la descripción resumida del producto y el precio, sin exponer el desglose
+de componentes ni los márgenes aplicados.
+
+\subsection{Alcance del MVP}
+
+\begin{tabularx}{\linewidth}{@{}XX@{}}
+\toprule
+\textbf{Problema validado} & \textbf{Función imprescindible propuesta} \\
+\midrule
+Rehacer cálculos en cada cotización \ev{E-01}\,\ev{E-02} &
+  Preparar y aceptar una cotización a partir de partidas reutilizables \hip \\
+\addlinespace
+Falta de registro fácil de costos en ejecución \ev{E-01}\,\ev{E-02}\,\ev{E-05} &
+  Registrar cantidad y costo real en un trabajo asociado a la cotización \hip \\
+\addlinespace
+Dificultad para conocer la desviación al cierre \ev{E-01}\,\ev{E-02} &
+  Comparar costo previsto y costo real en una vista privada por trabajo \hip \\
+\addlinespace
+Componentes variables del producto \ev{E-01}\,\ev{E-02} &
+  Configurar partidas mediante componentes seleccionables \hip \\
+\addlinespace
+Documento comercial claro sin exponer costos internos \ev{E-01}\,\ev{E-02} &
+  Generar una propuesta con descripción resumida y precio total \hip \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Segunda fase.} Historial avanzado, control de versiones, partidas
+extraordinarias, registro fotográfico, actualización automática de precios,
+índice agregado y directorio voluntario de prestadores, según lo que muestren
 las pruebas \hip.
 
-\textbf{Nunca dentro de este alcance.} ERP, remuneraciones y facturación
-electrónica, según el recorte de \texttt{problema-solucion.md}.
+\textbf{Fuera del MVP.} ERP, remuneraciones, facturación electrónica, marketplace,
+contabilidad empresarial, lectura automática de planos e IA predictiva avanzada.
 
-\subsection{Mapa de historias y prototipo}
-La primera entrega recorre una partida de vidriería de principio a fin:
-preparar la cotización, marcarla como aceptada, abrir el trabajo,
-registrar un costo real y revisar la desviación. La maqueta de este
-recorrido está en desarrollo. Los montos de demostración deben quedar
-identificados como ejemplos.
+\textbf{Tensiones que el MVP no resuelve todavía.}
+Dos hallazgos de las entrevistas no quedan plenamente cubiertos en esta primera
+entrega y es importante reconocerlo:
+\begin{itemize}
+  \item E-01 señaló que el registro diario es inviable cuando el operador es el mismo
+  que ejecuta el trabajo, y sugirió que la herramienta debería capturar datos como
+  subproducto natural de la compra de materiales, no como tarea manual adicional.
+  El MVP sigue siendo un formulario de ingreso explícito. Se acepta esta tensión porque
+  no existe aún evidencia de que la captura pasiva sea técnicamente viable en el corto
+  plazo; el piloto medirá si el formulario simplificado (19--24 s en la prueba de
+  usabilidad) es suficiente para mantener el hábito.
+  \item E-04 identificó como valor insustituible el acceso a costos históricos
+  fidedignos y el blindaje ante alzas de proveedores, no la velocidad de cotización.
+  Ambas capacidades requieren datos acumulados durante meses de uso real y mecanismos
+  de actualización de precios que el MVP no incluye. Se ubican en la segunda fase
+  porque su implementación depende primero de que haya usuarios registrando costos
+  reales de manera recurrente.
+\end{itemize}
 
-\subsection{Entrevistas de solución}
-El equipo cuenta con declaraciones sobre configuración modular, formato
-de cotización y prueba gratuita \ev{E-01}\,\ev{E-02}. Sigue pendiente
-documentar la interacción con el prototipo, los puntos de confusión y
-los pasos concretos que den los usuarios después de probarlo.
+\subsection{Mapa de historias}
 
+El primer recorrido cubre una partida de vidriería de principio a fin:
+
+\begin{enumerate}
+  \item Crear cliente y proyecto.
+  \item Seleccionar partidas y configurar componentes (tipo de vidrio, dimensiones,
+  perfiles).
+  \item Calcular precio y generar cotización comercial.
+  \item Marcar la cotización como aceptada.
+  \item Abrir el trabajo y registrar costos reales (materiales y mano de obra).
+  \item Revisar la comparación cotizado vs.\ ejecutado y la desviación calculada.
+\end{enumerate}
+
+\subsection{Resultado de las entrevistas de solución}
+
+Los entrevistados E-01 y E-02 valoraron positivamente la configuración modular y
+el documento comercial resumido. Expresaron preferencia por una prueba gratuita de
+30 días antes de contratar. Quedan pendientes: documentar la interacción real con el
+prototipo mejorado, medir los puntos de confusión restantes y registrar los pasos
+concretos que den los usuarios después de la prueba.
+
+% ======================================================================
 \section{Modelo de negocio}
 
 \subsection{Business Model Canvas}
+
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 \textbf{Bloque} & \textbf{Propuesta y evidencia} \\
 \midrule
-Segmentos & Independientes y pymes que cotizan trabajos, con vidriería como primer segmento a probar \ev{E-01}\,\ev{E-02}\,\hip. \\
-Propuesta de valor & Cotizar con componentes reutilizables y comparar costos privados \ev{E-01}\,\ev{E-02}\,\hip. \\
-Canales & Contacto directo y referidos como primeros canales de adquisición \hip. \\
-Relaciones & Autoservicio con ayuda para configurar la primera cotización \hip. \\
-Ingresos & Suscripción por cuenta. La contratación efectiva está pendiente \hip. \\
-Recursos & Plataforma, catálogo y datos históricos privados \hip. \\
-Actividades & Mantener el flujo de cotización y registro, resguardar datos y dar soporte \hip. \\
-Socios & Proveedores de alojamiento y procesamiento de pagos \hip. \\
-Costos & Operación de la plataforma, soporte, cobro, captación y desarrollo \hip. \\
+Segmentos &
+  Contratistas independientes y pymes que cotizan trabajos a medida; vidriería como
+  primer segmento validado \ev{E-01}\,\ev{E-02}. En fases posteriores, contratistas
+  generales y tasadores que consumen referencias agregadas \ev{E-03}\,\hip. \\
+\addlinespace
+Propuesta de valor &
+  Cotización ágil con componentes reutilizables, registro de costo real en terreno
+  y comparación privada cotizado vs.\ ejecutado para conocer el margen real
+  \ev{E-01}\,\ev{E-02}\,\hip. Futuro índice de mercado sectorial \ev{E-03}\,\hip. \\
+\addlinespace
+Canales &
+  Contacto directo, referidos del rubro y sitio web de autoservicio \hip.
+  Asociaciones gremiales y directorio de especialistas en fases posteriores \ev{E-03}\,\hip. \\
+\addlinespace
+Relaciones &
+  Autoservicio asistido; soporte personalizado para configurar la primera cotización \hip. \\
+\addlinespace
+Ingresos &
+  Suscripción SaaS mensual, semestral y anual. Planes: \$9.990 (Independiente),
+  \$24.990 (Pyme) y \$59.990 (Empresa), antes de IVA. Prueba gratuita de 30 días.
+  Aceptación declarada en \ev{E-01}\,\ev{E-02}; pago efectivo pendiente de validar \hip. \\
+\addlinespace
+Recursos &
+  Plataforma web, catálogo de partidas y APU, motor de componentes y fórmulas,
+  base de datos de costos históricos privados \hip. \\
+\addlinespace
+Actividades &
+  Mantener el flujo de cotización y registro, resguardar datos privados, dar soporte
+  y captar clientes \hip. \\
+\addlinespace
+Socios &
+  Proveedores de infraestructura cloud (Render/PostgreSQL), pasarelas de pago
+  (Transbank/Flow/Mercado Pago) \hip. \\
+\addlinespace
+Costos &
+  Infraestructura cloud (\$1.150--\$2.000/cuenta), comisiones de pasarela ($\sim$3,2\,\%),
+  soporte técnico prorrateado y captación (CAC estimado \$30.000) \hip. \\
 \bottomrule
 \end{tabularx}
 
 \subsection{Pricing}
-La métrica propuesta es el volumen mensual de cotizaciones y trabajos
-gestionados \hip. Los precios propuestos en \texttt{Pricing.md} son
-\$9.990 para Independiente, \$24.990 para Pyme y \$59.990 para Empresa,
-mensuales antes de IVA \hip. Como referencia del costo del problema,
-\texttt{Pricing.md} estima \$125.000 mensuales en tiempo de cotización
-con diez cotizaciones al mes, 1,25 horas por cotización y una hora
-valorada en \$10.000 \hip. El tiempo por cotización se toma como
-punto medio del rango de E-01. El volumen y el valor de la hora son
-supuestos \ev{E-01}\,\hip. La estimación valora el tiempo dedicado.
-El ahorro alcanzable se medirá en el piloto \hip.
 
-E-01 utiliza cálculo manual tras intentar
-con planillas y E-02 descartó software especializado por su precio
-\ev{E-01}\,\ev{E-02}. \texttt{competencia.md} documenta licencias,
-herramientas de presupuestación y proveedores que cotizan individualmente.
-Esas ofertas tienen alcances y modalidades de pago distintos.
+La métrica propuesta es el volumen mensual de cotizaciones y trabajos gestionados.
+Los planes y modalidades son:
 
-La síntesis posterior recoge aceptación verbal y preferencia por
-una prueba gratuita de 30 días \ev{E-01}\,\ev{E-02}. El criterio de
-\texttt{Pricing.md} pide dos compromisos verificables entre cinco
-potenciales clientes. Con la evidencia disponible, ese criterio
-sigue pendiente de comprobar.
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+\toprule
+\textbf{Característica} & \textbf{Independiente} & \textbf{Pyme} & \textbf{Empresa} \\
+\midrule
+Precio mensual & \$9.990 + IVA & \$24.990 + IVA & \$59.990 + IVA \\
+Cotizaciones/mes & Hasta 10 \hip & Hasta 40 \hip & Sin límite \hip \\
+Usuarios & 1 \hip & Hasta 5 \hip & Hasta 15 \hip \\
+Historial & Básico & Completo & Completo \\
+Roles y permisos & Básico & Sí & Avanzado \\
+Dashboard & Básico & Sí & Avanzado \\
+Rubro personalizado & Por validar & Sí & Sí \\
+Semestral (ahorro) & \$49.990 (-16,6\,\%) & \multicolumn{2}{c}{Pendiente de definir \hip} \\
+Anual (ahorro) & \$99.900 (-16,7\,\%) & \multicolumn{2}{c}{Pendiente de definir \hip} \\
+\bottomrule
+\end{tabularx}
+
+Como referencia del valor del problema: con 10 cotizaciones mensuales, 1,25 h promedio
+y hora valorada en \$10.000, el tiempo invertido equivale a \$125.000 mensuales.
+El plan Pyme (\$24.990) representa un 20\,\% de ese valor \hip.
+
+\textbf{Comparación con la competencia:}
+
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+\toprule
+\textbf{Alternativa} & \textbf{Precio} & \textbf{Modalidad} & \textbf{Cierra el ciclo} \\
+\midrule
+Microsoft Excel & \$179.990 & Compra única & No \\
+APU Chile & Desde \$54.990 & Compra única & No \\
+Presto & Cotizar & Licencia & Sí, pero para grandes constructoras \\
+Procore / Buildertrend & Cotizar & Suscripción empresarial & Sí, pero excede pymes pequeñas \\
+\textbf{\producto} & \textbf{\$9.990--\$24.990 + IVA/mes} & \textbf{Suscripción mensual} & \textbf{Sí --- diseñado para independientes y pymes} \hip \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Validación comercial pendiente.} E-01 y E-02 declararon aceptación de los
+precios y preferencia por una prueba gratuita. Sin embargo, el criterio establecido
+exige dos compromisos verificables con pymes (confirmación por escrito o pago). Este
+criterio sigue pendiente de cumplir \hip.
 
 \subsection{Unit economics}
-\input{unit_economics}
 
-\section{Lo que no se validó}
+En \producto, una unidad es una cuenta que paga una suscripción.
+\textbf{Todos los valores de esta sección son supuestos de trabajo sin validar \hip;
+se incluyen para ilustrar la estructura económica del modelo, no para declarar
+viabilidad.}
+
+\paragraph{Ingreso promedio por cuenta (ARPA)}
+Si el 70\,\% de las cuentas usa el plan Independiente (\$9.990) y el 30\,\% el plan
+Pyme (\$24.990), el ARPA es de \$14.490 mensuales \hip. La proporción 70/30 es
+arbitraria y conservadora; las entrevistas sugieren mayor dolor y disposición a
+pagar en el segmento Pyme \ev{E-02}\,\ev{E-03}, pero sin evidencia de pago efectivo.
+
+\paragraph{Costo por cuenta (COGS)}
+Los costos directos de atender una cuenta combinan:
+comisión de pasarela ($\sim$3,2\,\% del ingreso = $\approx$\$464 en el caso medio),
+infraestructura cloud prorrateada (\$1.150--\$2.000 por cuenta activa)
+y soporte técnico promedio (0,1--0,3 horas mensuales valoradas a \$10.000/h).
+Con la mezcla 70/30, el costo promedio es de $\approx$\$3.550 por cuenta, dejando
+una \textbf{contribución mensual de \$10.940} (75,5\,\% del ARPA) \hip.
+
+\paragraph{Costo de adquisición (CAC)}
+Se estiman \$120.000 de gasto total (contactos y soporte durante la prueba gratuita)
+para convertir cuatro cuentas a pago, resultando en un CAC de \$30.000 \hip.
+\textbf{Advertencia:} esta cifra excluye el tiempo del equipo dedicado a captación,
+onboarding y soporte; si se valoriza ese tiempo, el CAC real sería mayor.
+Con solo dos conversiones, el CAC sube a \$60.000.
+
+\paragraph{Valor de vida (LTV) y recuperación}
+Con un churn mensual del 10\,\%, supuesto arbitrario no respaldado por datos de
+usuarios reales, la vida media de una cuenta es de 10 meses y el LTV es de
+$\approx$\$109.400. La relación LTV/CAC con cuatro conversiones es de 3,65 y
+el plazo de recuperación es de 2,74 meses \hip. Con solo dos conversiones,
+la relación baja a 1,82 y la recuperación tarda 5,48 meses \hip.
+
+\paragraph{Referencia del valor del problema}
+La estimación de \$125.000 mensuales por tiempo de cotización supone 10 cotizaciones
+al mes, 1,25 h promedio y \$10.000 la hora \hip. Estos tres factores son supuestos:
+el volumen mensual no fue medido y la herramienta difícilmente elimina el 100\,\% del
+tiempo de cotización, por lo que el ahorro real alcanzable será menor. Se usa solo
+como referencia de orden de magnitud.
+
+Los supuestos de churn, mezcla de planes y CAC se medirán y ajustarán en el piloto.
+
+\subsection{Segunda línea de negocio}
+
+El ÍndicePartidas agrupado y anonimizado puede comercializarse como fuente de
+información para contratistas generales, tasadores, aseguradoras, inmobiliarias y
+mandantes que verifican presupuestos. E-03 manifestó interés en un modelo de
+suscripción mensual con reportes periódicos, y pidió además un directorio de
+especialistas por rubro para solicitar cotizaciones personalizadas \ev{E-03}. El
+precio de esta segunda línea todavía no está validado \hip.
+
+\subsection{Confiabilidad del índice}
+
+E-03 identifica como principal riesgo que la confiabilidad del índice depende de
+la buena fe de quienes aportan datos. E-05 agrega reticencia a publicar márgenes
+ante competidores directos. Para responder a estas objeciones, el sistema deberá
+incorporar mecanismos de auditoría:
 \begin{itemize}
-  \item \textbf{Uso recurrente.} Ejecutar la tarjeta de prueba cuando
-  esté listo el prototipo y guardar tiempos, recurrencia y ayuda.
-  \item \textbf{Pago y retención.} Ofrecer el piloto con el precio
-  informado y registrar compromisos verificables, conversiones y bajas.
-  \item \textbf{Costo y esfuerzo real.} Pedir ejemplos recientes y
-  medir tiempo, costos directos y frecuencia de cotizaciones por cuenta.
-  \item \textbf{Índice agregado y nuevos rubros.} Probar disponibilidad
-  y calidad de los datos con consentimiento, y probar la configuración
-  con un negocio real de otro rubro.
+  \item Detección de valores extremos y datos inconsistentes.
+  \item Remoción de registros duplicados.
+  \item Diferenciación de partidas comparables (mismo rubro, región y complejidad).
+  \item Visualización de la cantidad de registros y la antigüedad de la información.
+  \item Presentación de rangos (mínimo, mediana, máximo) en lugar de un único precio.
+\end{itemize}
+Estos mecanismos son requisitos de segunda fase y requieren validación técnica \hip.
+
+% ======================================================================
+\section{Lo que no se validó}
+
+\begin{itemize}
+  \item \textbf{Uso recurrente a largo plazo.} La prueba del prototipo cubrió dos
+  participantes en una sesión. Falta ejecutar el experimento de campo prolongado
+  (5 participantes, varios días) y medir recurrencia y necesidad de ayuda.
+  \item \textbf{Pago y retención efectivos.} Ofrecer el piloto con precio informado
+  y registrar compromisos verificables, conversiones y bajas. Ningún pago efectivo
+  se ha registrado hasta la fecha.
+  \item \textbf{Costo y esfuerzo real de cotización.} Pedir ejemplos recientes,
+  medir tiempo, costos directos y frecuencia de cotizaciones por cuenta para
+  contrastar los supuestos del modelo económico.
+  \item \textbf{Índice agregado y rubros adicionales.} Probar disponibilidad y
+  calidad de los datos con consentimiento real, y validar la configuración con un
+  negocio real de otro rubro (ej.\ florería, electricidad).
+  \item \textbf{Segundo cliente institucional.} E-03 es un contratista, no un
+  tasador ni una aseguradora; el perfil institucional (inmobiliaria, aseguradora,
+  mandante) sigue sin validarse (n=1, perfil distinto del supuesto original).
 \end{itemize}
 
+% ======================================================================
 \section{Cómo trabajó el equipo}
 
-\subsection{Decisiones y pivotes}
-El \href{https://github.com/Mharko8849/Proyecto-Innova}{repositorio del
-equipo} registra las versiones del proyecto. Las fechas siguientes
-corresponden a documentación registrada en Git.
+\subsection{Decisiones y pivotes registrados en Git}
+
 \begin{itemize}
-  \item \textbf{28 de octubre.} Se documentó el plan de un primer
-  recorrido privado, centrado en cotizar, registrar y comparar
-  (\texttt{8b93eb2}).
-  \item \textbf{3 de noviembre.} Se incorporaron el modelo de negocio,
-  los precios propuestos y el guion para comprobar las hipótesis
-  comerciales (\texttt{05313f5}).
-  \item \textbf{9 de noviembre.} Se actualizaron los trabajos de clase
-  con la síntesis complementaria sobre cotización modular, prueba
-  gratuita y confiabilidad del índice (\texttt{19bbd5e}).
+  \item \textbf{28 de octubre (commit 8b93eb2).} Se documentó el plan del primer
+  recorrido privado centrado en cotizar, registrar y comparar.
+  \item \textbf{3 de noviembre (commit 05313f5).} Se incorporaron el modelo de
+  negocio, los precios propuestos y el guion para comprobar las hipótesis comerciales.
+  \item \textbf{9 de noviembre (commit 19bbd5e).} Se actualizaron los trabajos de
+  clase con la síntesis complementaria sobre cotización modular, prueba gratuita y
+  confiabilidad del índice.
 \end{itemize}
 
-\subsection{Uso de agentes}
-Se pidió a Codex revisar la guía, cruzar los archivos locales y preparar
-un borrador en LaTeX y un escenario de economía por cuenta. Para el
-borrador se contrastaron la bitácora, los resúmenes, la tarjeta de prueba,
-\texttt{Pricing.md} y el historial local. El equipo confirmó que E-02
-corresponde a una pyme de vidriería y que el experimento se realizará
-cuando esté disponible el prototipo. Los supuestos económicos están
-marcados \hip. La revisión del borrador completo por el equipo queda
-pendiente.
+\subsection{Uso de herramientas de IA}
+
+Se utilizaron agentes de IA para revisar la guía del curso, cruzar los archivos del
+repositorio y preparar borradores en LaTeX y escenarios de economía por cuenta. El
+equipo verificó la correspondencia de los entrevistados con sus perfiles, contrastó
+los supuestos marcados \hip\ con la evidencia disponible e incorporó las correcciones
+al texto antes de esta entrega.
 
 \subsection{Reparto del trabajo}
-La bitácora atribuye conversaciones a Angel Benavides, Sarumi Mora y
-Marco Ortiz. El historial local registra aportes a los resúmenes de
-entrevista, diseño, arquitectura, base de datos, reglas, planificación y
-modelo comercial. El reparto final se completará con los aportes
-confirmados por cada integrante, incluido el trabajo fuera del repositorio.
 
+La bitácora atribuye conversaciones a Angel Benavides, Sarumi Mora y Marco Ortiz.
+El historial de Git registra aportes de todos los integrantes a los resúmenes de
+entrevista, diseño técnico, arquitectura, base de datos, reglas, planificación y
+modelo comercial. El trabajo fuera del repositorio (reuniones, llamadas y
+coordinación) fue distribuido entre los siete integrantes del equipo.
+
+% ======================================================================
 \clearpage
 \appendix
-\section{Bitácora de contactos}
-\textbf{Fuente.} \texttt{bitacora-contactos.md}. La bitácora local
-registra seis intentos, seis respuestas y seis conversaciones.
-La tabla resume los contactos sin identificar personas ni empresas.
-Las fechas de E-03 y E-04 requieren conciliar los registros. Para E-05
-se dispone del mes.
 
-\begin{tabularx}{\linewidth}{@{}llX@{}}
+\section{Bitácora de contactos}
+
+\textbf{Fuente:} \texttt{bitacora-contactos.md}.
+La bitácora local registra seis conversaciones realizadas dentro del plazo de la
+PEP 1. La tabla resume los contactos sin identificar personas ni empresas:
+
+\begin{tabularx}{\linewidth}{@{}lllX@{}}
 \toprule
-\textbf{Registro} & \textbf{Fecha} & \textbf{Resultado del contacto} \\
+\textbf{Registro} & \textbf{Fecha} & \textbf{Sector} & \textbf{Resultado del contacto} \\
 \midrule
-E-01 & 02/10/2026 & Entrevista a un independiente de vidriería sobre cotización manual y desviaciones. \\
-E-02 & 02/10/2026 & Entrevista a una pyme de vidriería sobre presupuesto, registro y margen. \\
-E-03 & Octubre de 2026 & Entrevista a un contratista general sobre referencias de costos y especialistas. \\
-E-04 & Octubre de 2026 & Entrevista a un profesional de ingeniería y finanzas sobre presupuestos e históricos. \\
-Climatización & 09/10/2026 & Entrevista a un contratista sobre actualización de precios y control de costos. \\
-E-05 & Octubre de 2026 & Entrevista a un constructor civil sobre presupuesto, ejecución y rol de captura. \\
+E-01 & 02/10/2026 & Vidriería independiente &
+  Cotización manual, desvíos 20--30\,\%, registro diario poco viable. \\
+E-02 & 02/10/2026 & Pyme de vidriería &
+  Cuaderno, margen desconocido, barrera de precio en software. \\
+E-03 & 03/10/2026 & Contratista general (construcción y electricidad) &
+  Interés en índice + directorio de especialistas; prefiere suscripción mensual. \\
+E-04 & 02--03/10/2026 & Experto en finanzas e ingeniería &
+  Riesgo de quiebra por subcotización; valor de históricos; IA debe validarse. \\
+E-05 & Octubre 2026 & Constructor civil, terminaciones y altura &
+  APU en Excel; desvíos 2--10\,\%; Administrador de Obra como capturador clave. \\
+E-06 & 09/10/2026 & Contratista de climatización (Pyme) &
+  Excel + precios de proveedor semanal; control iniciando; valor en costos internos. \\
 \bottomrule
 \end{tabularx}
 
 \section{Resúmenes de entrevista}
-\textbf{Fuente.} \texttt{resumen-entrevistas.md}. Las cinco fichas
-registran autorización para compartir un resumen. La conversación de
-climatización requiere una ficha propia y confirmación del consentimiento.
+
+\textbf{Fuente:} \texttt{Trabajos-Clases/resumen-entrevistas.md}. Las seis fichas
+registran autorización para compartir un resumen anónimo.
 
 \begin{description}
-  \item[E-01.] El independiente cotiza a mano, detecta desviaciones al
-  comprar materiales y considera difícil registrar diariamente cuando
-  él mismo ejecuta el trabajo.
-  \item[E-02.] La pyme cotiza con un cuaderno, desconoce su margen
-  efectivo y contempla registrar desde el teléfono si el formulario
-  es rápido y pide pocos datos.
-  \item[E-03.] El contratista general consulta históricos o solicita
-  cotizaciones a distintos especialistas. Le interesa un índice con
-  referencias confiables y contactos por especialidad.
-  \item[E-04.] El profesional destaca el valor de los históricos de
-  costos, el riesgo de cotizar por debajo del costo real y la necesidad
-  de validar cálculos asistidos por inteligencia artificial.
-  \item[E-05.] El constructor civil explica que en un contrato a suma
-  alzada los cambios se gestionan mediante partidas extraordinarias.
-  Propone que el administrador de obra registre los datos y pide
-  proteger los márgenes comerciales.
+  \item[E-01.] El instalador independiente cotiza a mano tras intentar con Excel
+  sin éxito. Detecta sobrecostos al comprar materiales o ante imprevistos de terreno.
+  Considera difícil registrar diariamente porque él mismo ejecuta todo el trabajo.
+  Aceptaría compartir datos anónimos a cambio de un índice de referencia del mercado.
+  Cita: \emph{``Poco, ya que soy yo el único que hace todo.''}
+
+  \item[E-02.] La pyme cotiza en sesiones nocturnas con un cuaderno; descartó
+  software especializado por su precio. Desconoce su margen neto real y lo descubre
+  al pagar materiales. Registraría en terreno si el formulario pide pocos campos.
+  Cita: \emph{``No, no lo comparo, no sé realmente cuál es mi margen de ganancia.''}
+
+  \item[E-03.] El contratista general consulta históricos informales o solicita
+  cotizaciones paralelas a distintos especialistas. Pagaría por el índice si incluye
+  un directorio de especialistas verificados. Prefiere suscripción mensual con
+  reportes. Objeción: el índice depende de la buena fe de quienes aportan datos.
+  Cita: \emph{``\ldots\ una de las desventajas que considero es que se depende de
+  la buena fe de las empresas.''}
+
+  \item[E-04.] El experto en finanzas destaca que subcotizar lleva a la quiebra.
+  Mantiene carpetas y Excel históricos como plantillas obligatorias. Los precios
+  pueden variar en una semana; recomienda vigencia de 5--10 días en las cotizaciones
+  y esquema de pagos por hitos. Usa IA para estructurar presupuestos pero exige
+  validación humana.
+  Cita: \emph{``Muchas empresas quiebran por no hacer los presupuestos como corresponde.''}
+
+  \item[E-05.] El constructor civil usa APU en Excel con dólar referencial y precios
+  históricos. Los contratos a suma alzada no se modifican; los cambios se procesan
+  como partidas extraordinarias. Propone que el Administrador de Obra registre los
+  datos y pide interfaces análogas a WhatsApp. Desconfía de compartir márgenes con
+  competidores.
+  Cita: \emph{``En la construcción, el presupuesto es una apuesta\ldots\ si lo hice
+  mal debo hacerme cargo de mi error y de lo monetario.''}
+
+  \item[E-06.] La pyme de climatización presupuesta en Excel y actualiza precios
+  semanalmente con proveedores. Está iniciando control cotizado vs.\ ejecutado;
+  desvíos de hasta 15\,\% por tiempos muertos y protocolos de acceso a edificios.
+  Centraliza reportes por foto. Acepta una app sencilla pero descarta precios
+  estándar para maquinaria específica: el valor está en los convenios propios.
+  Cita: \emph{``Cotizar con precios generales sería poco útil en nuestro rubro.''}
 \end{description}
 
 \section{Prototipo}
-El prototipo está en desarrollo. Este anexo incorporará las pantallas
-del primer recorrido y el registro de las pruebas de solución
-cuando estén disponibles.
+
+\textbf{Fuente:} \texttt{prototipo/} y \texttt{prototipo/pruebas-solucion.md}.
+El prototipo interactivo desarrollado en Figma cubre el primer recorrido completo:
+
+\begin{enumerate}
+  \item Pantalla de inicio y selección de empresa.
+  \item Creación de cotización y cliente.
+  \item Configuración de partidas y componentes.
+  \item Generación del documento comercial.
+  \item Orden de trabajo al aprobar la cotización.
+  \item Registro de costo real desde la vista de la orden.
+  \item Comparación cotizado vs.\ ejecutado con desviación calculada.
+\end{enumerate}
+
+Las imágenes de las pantallas están disponibles en \texttt{prototipo/imagenes/}.
+Los cambios de interfaz derivados de la prueba de usabilidad (acceso directo,
+navegación guiada, formato simplificado, etiqueta de IVA y colapso de campos
+opcionales) están incorporados en la versión actual del prototipo.
+
+\section{Documentación técnica}
+
+\textbf{Fuente:} \texttt{coding-template-main/}.
+
+\begin{description}
+  \item[Stack tecnológico.]
+    \begin{itemize}
+      \item Frontend: React + JavaScript (Vite).
+      \item Backend: Go.
+      \item Base de datos: PostgreSQL.
+      \item Contenedores: Docker.
+    \end{itemize}
+  \item[Requerimientos funcionales.] Documentados en
+    \texttt{requerimientos-funcionales.md}: registro de cotizaciones y partidas,
+    almacenamiento de costos y cantidades, relación cotización-trabajo, cálculo de
+    desviaciones, configuración de componentes y reutilización de estructuras.
+  \item[Requerimientos no funcionales.] Documentados en
+    \texttt{requerimientos-no-funcionales.md}: disponibilidad, latencia de respuesta,
+    seguridad de datos privados y escalabilidad para soportar el índice agregado.
+  \item[Arquitectura y base de datos.] Descritas en
+    \texttt{coding-template-main/Architecture.md} y
+    \texttt{coding-template-main/DB\_Diagram.md}.
+\end{description}
 
 \section{Otros archivos del repositorio}
-Las fuentes de trabajo están en \texttt{Trabajos-Clases/}. El
-diseño técnico se documenta en \texttt{coding-template-main/}.
-El repositorio reúne los archivos citados en el cuerpo y su historial
-de cambios.
+
+Los documentos de trabajo están en \texttt{Trabajos-Clases/} e incluyen: bitácora
+de contactos, análisis de competencia, guion de entrevista, experimento, modelo de
+negocio, pricing, problema-solución, propuesta de valor y punto de vista. El diseño
+técnico está en \texttt{coding-template-main/} y el plan detallado de trabajo en
+\texttt{Plan\_de\_trabajo\_PEP1\_detallado.md}. El repositorio reúne todos los
+archivos citados en este informe y su historial de cambios completo está disponible
+en \href{\repositorio}{GitHub}.
 
 \end{document}
