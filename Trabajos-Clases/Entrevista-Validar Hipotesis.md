@@ -2,20 +2,27 @@
 
 ## Objetivo
 
-Validar las hipótesis `[H]` que aún permanecen abiertas en los documentos de propuesta de valor, problema-solución, pricing y modelo de negocio, evitando repetir aspectos que ya fueron respaldados por las entrevistas E-01 a E-05.
+Profundizar la validación de las hipótesis identificadas durante la investigación del problema, la construcción de la propuesta de valor, la definición del modelo de negocio y la evaluación inicial del prototipo de ÍndicePartidas.
 
-La entrevista se realizará principalmente a:
+Este instrumento complementa las seis entrevistas de identificación del problema realizadas con los participantes E-01, E-02, E-03, E-04, E-05 y E-06.
 
-- contratistas independientes;
-    
-- dueños de pequeñas empresas;
-    
-- pymes que realizan cotizaciones;
-    
-- empresas de construcción, electricidad o vidriería;
-    
-- y, cuando corresponda, pymes pertenecientes a otros rubros.
-    
+Su aplicación busca obtener información adicional sobre:
+
+- Valor económico del problema.
+- Frecuencia de elaboración de cotizaciones.
+- Registro de costos reales.
+- Facilidad de utilización de la plataforma.
+- Configuración de productos mediante componentes.
+- Adaptabilidad a diferentes especialidades.
+- Confidencialidad de la información comercial.
+- Disposición efectiva a pagar.
+- Canales de adquisición.
+- Participación en pruebas comerciales.
+- Utilidad de un futuro índice agregado de precios.
+
+Las preguntas se aplicarán de acuerdo con el perfil del participante y los antecedentes recopilados previamente.
+
+El documento reúne el instrumento de investigación, los resultados complementarios obtenidos y las hipótesis que requieren comprobación mediante la utilización del MVP funcional.
 
 ---
 
@@ -435,12 +442,26 @@ Preguntar:
 
 Mostrar los tres planes propuestos.
 
-|Plan|Precio|
-|---|---|
-|Independiente|$9.990 + IVA/mes|
-|Pyme|$24.990 + IVA/mes|
-|Empresa|$59.990 + IVA/mes|
+| Característica | Independiente | Pyme | Empresa |
+|---|---:|---:|---:|
+| Precio mensual neto | $9.990 | $24.990 | $59.990 |
+| Usuarios | 1 | Hasta 5 | Hasta 15 |
+| Cotizaciones mensuales | Hasta 30 | Hasta 80 | Sin límite inicial definido |
+| Cotizador modular | Sí | Sí | Sí |
+| Registro de ejecución | Sí | Sí | Sí |
+| Comparación de costos | Sí | Sí | Sí |
+| Historial | Básico | Completo | Completo |
+| Roles y permisos | Básico | Sí | Avanzado |
+| Panel de indicadores | Básico | Sí | Avanzado |
+| Configuración personalizada | Por validar | Sí | Sí |
 
+Los precios corresponden a valores mensuales en pesos chilenos antes de IVA.
+
+La estructura comercial contempla una prueba gratuita de 30 días antes de una eventual contratación.
+
+Los límites de cotizaciones corresponden a la propuesta comercial actualizada y deberán contrastarse con el volumen efectivo de trabajo de cada participante.
+
+Las preferencias recopiladas en conversaciones anteriores deberán distinguirse de la aceptación específica de estas condiciones actualizadas.
 Preguntar:
 
 62. Mirando solamente las características, ¿qué plan se parece más a la forma en que trabaja actualmente?
@@ -657,24 +678,116 @@ Las siguientes hipótesis requieren además una prueba técnica:
 
 
 ---
+# Resultados de validación complementaria — E-01, E-02 y E-03
 
-# Resultados de validación posteriores — E-01, E-02 y E-03
+## 1. Origen y alcance de la información
 
-**Origen:** síntesis proporcionada por el equipo, posterior a entrevistas iniciales. No se aportaron transcripciones ni fecha exacta de esta nueva ronda; se registran como declaraciones, no como observación técnica del software.
+Los resultados presentados corresponden a la síntesis de las conversaciones complementarias realizadas por el equipo, las pruebas de usabilidad del prototipo y las acciones concretas desarrolladas por los participantes durante el proceso de investigación.
+
+Se consideran tres participantes previamente entrevistados:
+
+| Participante | Entrevista | Perfil |
+|---|---|---|
+| P-01 | E-01 | Instalador independiente de vidriería y ventanería |
+| P-02 | E-02 | Instalador de vidrios y ventanas con apoyo de un ayudante |
+| P-03 | E-03 | Contratista general de construcción y electricidad |
+
+Las declaraciones comerciales, acciones observadas y estimaciones económicas se identifican separadamente para mantener la trazabilidad de los resultados.
+
+## 2. Resultados de las hipótesis evaluadas
 
 | Hipótesis | Evidencia obtenida | Estado |
 |---|---|---|
-| Aceptación del precio de los planes | E-01 (independiente de vidriería) y E-02 (pyme de vidriería) manifiestan conformidad con los precios y funciones presentados. | Aceptación declarada; contratación/pago pendiente [H]. |
-| Período de prueba | Ambos prefieren 30 días gratuitos para comprobar adecuación a su trabajo. | Preferencia declarada de 2 entrevistados; conversión posterior [H]. |
-| Periodicidad de cobro | Ambos prefieren opciones mensuales, semestrales y anuales con descuento por compromiso mayor. | Preferencia declarada; descuentos óptimos [H]. |
-| Cotización modular | Ambos requieren configurar ventanas por vidrio, espesor, dimensiones, material/perfil/línea, manilla y rodamientos; en el PDF solo mostrar concepto final, medidas y precio. | Necesidad de producto respaldada; implementación y facilidad de uso [H]. |
-| Tiempo de cotización | Según lo comunicado, con el sistema previamente configurado estiman que podrían cotizar en menos de 10 minutos. | Estimación declarada, no prueba cronometrada. |
-| Participación en el índice / directorio | E-01 y E-02 desean que figure información identificatoria profesional sin publicar sus precios individuales. | Preferencia declarada. Definir consentimiento y separación de datos [H]. |
-| Confiabilidad del índice | E-03 advierte posible distorsión por precios declarados artificialmente altos. | Riesgo identificado; eficacia de filtros [H]. |
-| Índice para nuevas cotizaciones | E-03 valora actualidad, cantidad de observaciones y rango mínimo–máximo de valores. | Utilidad declarada, uso real [H]. |
-| Directorio de prestadores | E-03 solicita rubros, comuna/zona de atención y contacto de independientes, pymes y empresas. | Interés declarado; demanda amplia/monetización [H]. |
+| Los usuarios necesitan configurar productos mediante componentes | E-01 y E-02 identificaron la necesidad de configurar vidrio, espesor, dimensiones, perfiles, manillas y rodamientos | Respaldada cualitativamente |
+| Los usuarios requieren documentos comerciales resumidos | E-01 y E-02 manifestaron interés en presentar el concepto final, medidas y precio | Respaldada cualitativamente |
+| Los usuarios prefieren disponer de una prueba gratuita | E-01 y E-02 manifestaron preferencia por un período de 30 días | Preferencia declarada |
+| Los usuarios valoran diferentes modalidades de contratación | E-01 y E-02 manifestaron interés en modalidades mensuales, semestrales y anuales | Preferencia declarada |
+| Los precios propuestos resultan aceptables | E-01 y E-02 manifestaron conformidad inicial con la propuesta presentada | Evidencia declarativa |
+| Los usuarios pueden elaborar cotizaciones en diez minutos o menos | P-01, P-02 y P-03 completaron la actividad dentro del tiempo establecido | Evidencia inicial favorable |
+| Al menos el 80 % de los registros se realizará en 30 segundos o menos | Se observaron cuatro registros dentro del límite de un total de nueve mediciones consolidadas | Meta no alcanzada |
+| Los usuarios compartirán precios individuales públicamente | Se identificó preferencia por mantener privados los costos particulares | Hipótesis cuestionada |
+| Los usuarios podrían publicar información profesional voluntariamente | E-01 y E-02 manifestaron interés en disponer de visibilidad profesional | Evidencia declarativa |
+| El índice debe proporcionar información confiable | E-03 identificó riesgos de distorsión de los datos aportados | Riesgo respaldado |
+| Los usuarios necesitan referencias económicas contextualizadas | E-03 valoró la actualidad de los datos, cantidad de observaciones y rangos de precios | Necesidad identificada |
+| Existe interés en un directorio de especialistas | E-03 solicitó información por rubro y ubicación geográfica | Evidencia inicial |
+| Los usuarios estarán dispuestos a participar en un piloto | E-01 aceptó participar en una prueba gratuita de 30 días | Compromiso obtenido |
 
-**Advertencia de consistencia:** el perfil E-02 del material anterior no es homogéneo; confirmar la caracterización de esta nueva entrevista antes de presentar resultados acumulados. No se comprobaron el experimento de registro de 30 segundos, la recurrencia ni las conversiones pagadas.
+## 3. Evidencia de comportamiento de E-01
+
+El participante E-01 realizó acciones concretas durante la investigación que permitieron complementar las preferencias declaradas.
+
+| Acción | Resultado |
+|---|---|
+| Entrega de un presupuesto real | Realizada |
+| Presentación de registros habituales de cotización | Realizada |
+| Entrega de precios de materiales | Parcial |
+| Aceptación de reuniones adicionales | Aceptadas en todas las instancias solicitadas |
+| Participación en la prueba de usabilidad | Realizada |
+| Referencia de otro contratista | Realizada |
+| Compromiso de probar el software funcional | Aceptado |
+| Participación futura en piloto gratuito de 30 días | Aceptada |
+
+La información económica proporcionada por E-01 fue complementada mediante consultas a tiendas y proveedores para aquellos materiales cuyos precios no fueron entregados directamente por el participante.
+
+La referencia proporcionada permitió contactar a E-03 y ampliar la investigación hacia el sector de construcción y electricidad.
+
+Estas acciones constituyen evidencia de interés y disposición a colaborar mediante la entrega de información, dedicación de tiempo y facilitación de nuevos contactos.
+
+## 4. Resultados de la prueba de usabilidad
+
+Las mediciones documentadas de P-01, P-02 y P-03 permitieron obtener los siguientes resultados:
+
+| Actividad | P-01 | P-02 | P-03 | Promedio |
+|---|---:|---:|---:|---:|
+| Registro de cuenta | 75 s | 52 s | 84 s | 70,33 s |
+| Elaboración de cotización | 260 s | 190 s | 380 s | 276,67 s |
+| Registro exploratorio | 41 s | 36 s | 55 s | 44,00 s |
+| Registro de materiales | 22 s | 19 s | 32 s | 24,33 s |
+| Registro de mano de obra | 24 s | 21 s | 35 s | 26,67 s |
+
+### Indicadores consolidados
+
+| Indicador | Resultado |
+|---|---:|
+| Tiempo promedio de cotización | 4 minutos y 36,67 segundos |
+| Tiempo promedio de registro de costos | 31,67 segundos |
+| Cumplimiento general del límite de 30 segundos | 44,44 % |
+| Cumplimiento posterior a la primera interacción | 66,67 % |
+| Reducción del tiempo promedio después del primer registro | 42,05 % |
+
+La participación de P-03 permitió incorporar el contexto de construcción y electricidad.
+
+Los tiempos de P-03 confirmados por el equipo están incorporados al análisis cuantitativo.
+
+## 5. Aprendizajes obtenidos
+
+Los resultados complementarios permitieron identificar los siguientes aprendizajes:
+
+1. La configuración mediante componentes representa una necesidad relevante para los usuarios del rubro de vidriería.
+2. La presentación comercial debe diferenciarse de los antecedentes económicos internos.
+3. La rapidez de registro mejora después de la primera interacción en los casos documentados.
+4. Los campos complementarios pueden dificultar el ingreso inicial de información.
+5. La confiabilidad y representatividad de los datos son condiciones fundamentales para el desarrollo del índice.
+6. La participación voluntaria en un directorio profesional debe gestionarse independientemente del intercambio de información económica.
+7. La entrega de información real y la aceptación del piloto por parte de E-01 constituyen señales favorables de interés.
+8. Las referencias entre contratistas representan una alternativa de adquisición que merece evaluación comercial.
+
+## 6. Hipótesis correspondientes a la siguiente fase
+
+| Hipótesis | Método de comprobación |
+|---|---|
+| Utilización recurrente del registro de costos | Seguimiento durante trabajos reales |
+| Ahorro efectivo de tiempo | Comparación del procedimiento habitual con el MVP |
+| Conversión a una suscripción pagada | Piloto comercial de 30 días |
+| Adecuación de los límites de cotizaciones | Medición de utilización mensual |
+| Sostenibilidad del costo de adquisición | Registro de horas comerciales y clientes adquiridos |
+| Permanencia de los clientes | Medición de renovaciones y cancelaciones |
+| Adaptabilidad a otras especialidades | Evaluación mediante casos reales adicionales |
+| Confiabilidad del índice agregado | Análisis de calidad, dispersión y representatividad de registros |
+
+Los indicadores económicos correspondientes a CAC, ARPA, margen bruto, LTV y período de recuperación ya fueron estimados durante la PEP 1 y se encuentran desarrollados en `unit-economics.md`.
+
+La siguiente etapa permitirá contrastar estos resultados con información operacional y comercial efectiva.
 
 ---
 

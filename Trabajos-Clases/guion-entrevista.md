@@ -4,6 +4,61 @@
 **Público objetivo:** Contratistas independientes, maestros especialistas, dueños de pymes de servicios/construcción (Vidriería, Electricidad, Construcción general y afines) y potenciales clientes del índice (mandantes/coordinadores).
 
 ---
+## Objetivo del instrumento
+
+El presente guion tiene como propósito orientar las entrevistas de identificación del problema y las conversaciones complementarias de validación de la solución asociadas al proyecto ÍndicePartidas.
+
+La investigación busca comprender los procedimientos que utilizan actualmente los contratistas para elaborar cotizaciones, registrar gastos de ejecución, controlar sus costos y evaluar los resultados económicos de sus trabajos.
+
+El instrumento se estructura mediante preguntas abiertas y actividades prácticas que permiten distinguir entre experiencias reales, opiniones, preferencias declaradas y comportamientos observables.
+
+## Metodología de aplicación
+
+Las entrevistas se desarrollan mediante una modalidad semiestructurada, permitiendo adaptar las preguntas al perfil y experiencia de cada participante.
+
+El entrevistador deberá:
+
+1. Solicitar autorización para tomar notas y compartir un resumen anonimizado con fines académicos.
+2. Identificar el rol y las responsabilidades del participante.
+3. Consultar inicialmente por experiencias reales y procedimientos actuales.
+4. Evitar presentar la solución antes de comprender el problema.
+5. Registrar los problemas mencionados espontáneamente.
+6. Diferenciar las declaraciones del entrevistado de las interpretaciones del equipo.
+7. Solicitar ejemplos concretos cuando sea posible.
+8. Registrar antecedentes económicos indicando su procedencia.
+9. Identificar objeciones y respuestas contrarias a las hipótesis iniciales.
+10. Solicitar un siguiente paso concreto cuando corresponda.
+
+La aplicación completa del cuestionario dependerá del perfil del entrevistado, del tiempo disponible y de la etapa de investigación.
+
+Las preguntas de validación de solución, disposición comercial y utilización del prototipo se aplican como actividades complementarias cuando corresponda.
+
+## Clasificación de la evidencia
+
+| Tipo de evidencia | Descripción |
+|---|---|
+| Experiencia declarada | Descripción de una situación efectivamente vivida por el participante |
+| Comportamiento observado | Acción realizada durante una prueba o demostración |
+| Evidencia documental | Presupuesto, registro, planilla u otro antecedente proporcionado |
+| Preferencia declarada | Opinión sobre una característica, modalidad o precio |
+| Compromiso | Aceptación de una acción futura concreta |
+| Hipótesis [H] | Interpretación del equipo pendiente de comprobación |
+
+## Relación con los instrumentos del proyecto
+
+El guion se complementa con los siguientes documentos:
+
+- `bitacora-contactos.md`
+- `resumen-entrevistas.md`
+- `Entrevista-Validar Hipotesis.md`
+- `experimento.md`
+- `../prototipo/pruebas-solucion.md`
+
+Los resultados efectivamente obtenidos se documentan en los archivos correspondientes.
+
+La inclusión de una pregunta dentro del guion no implica que haya sido aplicada a todos los participantes.
+
+---
 
 ## Protocolo de Apertura y Consentimiento Informado
 
@@ -13,8 +68,8 @@
 >  
 > *La información que nos comparta será tratada con estricta confidencialidad y de forma 100% anonimizada (no publicaremos su nombre personal ni el nombre de su empresa). Solo compartiremos resúmenes consolidados con fines académicos en el banco de entrevistas del curso. ¿Nos autoriza a tomar notas durante la entrevista?"*
 
-- [ ] Consentimiento otorgado para tomar notas.
-- [ ] Consentimiento otorgado para publicar resumen anónimo en el banco del curso.
+- [x] Consentimiento otorgado para tomar notas.
+- [x] Consentimiento otorgado para publicar resumen anónimo en el banco del curso.
 
 ---
 
@@ -105,18 +160,91 @@
 
 ---
 
-## 9. Disposición a Pagar y Modelo de Planes
+## 9. Disposición a pagar y modelo de planes
 
-*(Se presentan los planes orientativos: Independiente, Pyme y Empresa).*
+### Objetivo
 
-36. Entre las alternativas presentadas, ¿cuál refleja mejor el tamaño y necesidad de su actividad?
-37. Frente al precio propuesto para el plan correspondiente (ej. Plan Pyme a $24.990 + IVA/mes):  
-    - ¿Considera que el ahorro de tiempo y el control de sobrecostos justifican ese valor?
-    - ¿Qué modalidad de cobro preferiría (mensual, anual con descuento, prueba gratuita inicial)?
-38. **Pregunta de compromiso:** *"Estamos coordinando un piloto inicial de ÍndicePartidas. Si mantenemos las funciones que revisamos, ¿le gustaría dejar sus datos de contacto para ser de los primeros en probarlo cuando esté disponible?"*
-    - [ ] Acepta sumarse al piloto.
-    - [ ] Solicita reunión o demostración posterior.
-    - [ ] Rechaza / no le interesa (Registrar motivo concreto): ___________________________
+Evaluar la percepción económica de la propuesta, identificar las alternativas utilizadas actualmente por el participante y determinar qué condiciones serían necesarias para considerar la contratación de una herramienta digital.
+
+### Identificación del comportamiento económico actual
+
+36. ¿Cuánto dinero destina actualmente a herramientas, programas o servicios relacionados con la elaboración de presupuestos y el control de sus trabajos?
+
+Preguntas complementarias:
+
+- ¿Cuándo fue la última vez que pagó por una herramienta de este tipo?
+- ¿Qué funcionalidades utilizaba?
+- ¿Qué circunstancias motivaron su contratación o abandono?
+- ¿Quién autoriza este tipo de gastos?
+- ¿Cuántas cotizaciones elaboró durante los últimos 30 días?
+- ¿Cuántas personas necesitarían utilizar una plataforma de estas características?
+
+### Presentación de la oferta comercial
+
+Una vez identificadas las necesidades del participante, presentar la estructura comercial propuesta.
+
+| Característica | Independiente | Pyme | Empresa |
+|---|---:|---:|---:|
+| Precio mensual neto | $9.990 | $24.990 | $59.990 |
+| Usuarios | 1 | Hasta 5 | Hasta 15 |
+| Cotizaciones mensuales | Hasta 30 | Hasta 80 | Sin límite inicial definido |
+| Cotizador modular | Sí | Sí | Sí |
+| Registro de ejecución | Sí | Sí | Sí |
+| Comparación de costos | Sí | Sí | Sí |
+| Historial | Básico | Completo | Completo |
+| Roles y permisos | Básico | Sí | Avanzado |
+| Panel de indicadores | Básico | Sí | Avanzado |
+| Configuración personalizada | Por validar | Sí | Sí |
+
+Los valores corresponden a precios mensuales antes de IVA y representan una propuesta comercial en evaluación.
+
+Los límites de 30 y 80 cotizaciones corresponden a la versión actualizada de los planes.
+
+37. Considerando la cantidad de trabajos y cotizaciones que realiza habitualmente, ¿cuál de estas alternativas se ajusta mejor a las necesidades de su negocio?
+
+Preguntas complementarias:
+
+- ¿Qué funcionalidades utilizaría con mayor frecuencia?
+- ¿Qué funcionalidades considera innecesarias?
+- ¿Qué características adicionales necesitaría?
+- ¿Qué dificultades tendría para incorporar esta herramienta?
+- ¿Qué tendría que comprobar antes de contratarla?
+- ¿Qué opinión tiene sobre el precio del plan seleccionado?
+- ¿Qué modalidad de contratación se ajustaría mejor a su negocio?
+
+### Solicitud de un compromiso concreto
+
+38. Presentar la siguiente invitación, adaptando el plan al perfil del participante.
+
+> Estamos preparando una prueba gratuita de ÍndicePartidas durante 30 días. El objetivo es que pueda utilizar la plataforma con sus propios trabajos y evaluar si resulta útil para su negocio.
+>
+> Antes de comenzar, le informaremos el precio y las condiciones correspondientes al plan seleccionado.
+>
+> ¿Le interesaría participar en esta prueba cuando el producto se encuentre disponible?
+
+Si el participante manifiesta interés, consultar:
+
+- ¿Podríamos agendar una reunión para configurar su primera cotización?
+- ¿Podría facilitar un presupuesto anonimizado para realizar una prueba?
+- ¿Estaría dispuesto a mostrar cómo registra actualmente sus costos?
+- ¿Podríamos realizar una reunión de seguimiento después de utilizar la herramienta?
+- ¿Conoce a otro contratista que enfrente dificultades similares?
+
+### Registro de acciones
+
+| Acción | Evidencia que debe registrarse |
+|---|---|
+| Interés verbal | Declaración del participante |
+| Entrega de información | Tipo de documento o antecedente proporcionado |
+| Reunión adicional | Aceptación y realización de la reunión |
+| Referencia de otro profesional | Identificador del nuevo contacto |
+| Participación en piloto | Confirmación del participante |
+| Aceptación de condiciones comerciales | Plan y precio efectivamente informados |
+| Contratación | Registro de pago cuando corresponda |
+
+Las declaraciones de interés, compromisos de participación y pagos efectivos deberán registrarse separadamente.
+
+El entrevistador deberá conservar también los motivos de rechazo y las objeciones comerciales.
 
 ---
 
@@ -124,4 +252,66 @@
 
 39. En resumen, ¿cuál sería el beneficio principal que le aportaría una herramienta como esta?
 40. ¿Tiene algún comentario final o recomendación que deberíamos tener en cuenta?
+---
+---
 
+## 11. Registro posterior a la entrevista
+
+Una vez finalizada la conversación, el entrevistador deberá organizar los antecedentes obtenidos utilizando los siguientes criterios.
+
+| Campo | Información que debe registrarse |
+|---|---|
+| Código | Identificador anonimizado del participante |
+| Fecha | Fecha efectiva de la conversación |
+| Responsable | Integrante que realizó la entrevista |
+| Rol | Responsabilidades del participante |
+| Especialidad | Actividad económica |
+| Duración | Tiempo de la conversación |
+| Consentimiento | Autorización para compartir el resumen |
+| Procedimiento actual | Herramientas y mecanismos utilizados |
+| Problema espontáneo | Dificultad mencionada antes de presentar la solución |
+| Frecuencia | Cantidad de veces que enfrenta el problema |
+| Impacto económico | Tiempo, gastos y desviaciones declaradas |
+| Evidencia documental | Antecedentes proporcionados voluntariamente |
+| Cita textual | Declaración relevante del entrevistado |
+| Hallazgo inesperado | Información que amplía la comprensión del problema |
+| Contradicción | Evidencia contraria a las hipótesis iniciales |
+| Decisión derivada | Modificación propuesta por el equipo |
+| Siguiente paso | Acción acordada con el participante |
+
+## 12. Consideraciones metodológicas
+
+Las conclusiones deberán construirse utilizando la evidencia obtenida durante las conversaciones.
+
+El equipo deberá evitar:
+
+- Inducir respuestas favorables hacia la solución.
+- Confundir opiniones con comportamientos observados.
+- Presentar simulaciones como entrevistas reales.
+- Atribuir declaraciones a participantes diferentes.
+- Generalizar los resultados de la muestra a todo el mercado.
+- Interpretar una prueba gratuita como una contratación pagada.
+- Incorporar cifras económicas sin identificar su procedencia.
+- Completar información ausente mediante suposiciones presentadas como hechos.
+
+Las modificaciones posteriores del instrumento deberán conservarse mediante el historial del repositorio para identificar la evolución de la investigación.
+
+## 13. Evidencia de aplicación
+
+Durante la investigación se documentaron seis entrevistas de identificación del problema y tres participaciones posteriores en pruebas de solución.
+
+| Código | Perfil | Participación en prototipo |
+|---|---|---|
+| E-01 | Instalador independiente de vidriería | P-01 |
+| E-02 | Instalador de ventanas con ayudante | P-02 |
+| E-03 | Contratista general de construcción y electricidad | P-03 |
+| E-04 | Profesional de ingeniería y finanzas | Sin prueba documentada |
+| E-05 | Constructor civil | Sin prueba documentada |
+| E-06 | Contratista de climatización y ventilación | Sin prueba documentada |
+
+Los resultados se encuentran documentados en los siguientes archivos:
+
+- [Bitácora de contactos](bitacora-contactos.md)
+- [Resúmenes de entrevistas](resumen-entrevistas.md)
+- [Experimento](experimento.md)
+- Pruebas de solución
